@@ -1,0 +1,20 @@
+{
+  "name": "cafe-backend",
+  "version": "1.0.0",
+  "description": "Backend for Cafe Management System",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb-memory-server": "^9.1.1",
+    "mongoose": "^8.2.1"
+  }
+}
